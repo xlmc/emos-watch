@@ -1,7 +1,7 @@
 {
   "name": "超级战队",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-super-sentai.gif",
-  "updated_at": "2026-11-29 11:58:35",
+  "updated_at": "2026-11-30 01:10:48",
   "videos": [
     {
       "tmdb_id": 275648,
@@ -54,7 +54,7 @@
     {
       "tmdb_id": 103386,
       "tmdb_type": "tv",
-      "title": "宇宙战队球连者",
+      "title": "宇宙战队九连者",
       "sort": 9
     },
     {
