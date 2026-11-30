@@ -1,7 +1,7 @@
 {
   "name": "今日更新综艺",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-variety.gif",
-  "updated_at": "2026-11-30 12:31:46",
+  "updated_at": "2026-12-01 05:40:39",
   "videos": [
     {
       "tmdb_id": 326406,
@@ -208,70 +208,58 @@
       "sort": 34
     },
     {
-      "tmdb_id": 331649,
-      "tmdb_type": "tv",
-      "title": "大哥小助理",
-      "sort": 35
-    },
-    {
       "tmdb_id": 331831,
       "tmdb_type": "tv",
       "title": "加油！汪汪",
-      "sort": 36
+      "sort": 35
     },
     {
       "tmdb_id": 331587,
       "tmdb_type": "tv",
       "title": "伦敦合伙人",
-      "sort": 37
+      "sort": 36
     },
     {
       "tmdb_id": 331686,
       "tmdb_type": "tv",
       "title": "姐姐快醒醒",
-      "sort": 38
+      "sort": 37
     },
     {
       "tmdb_id": 330052,
       "tmdb_type": "tv",
       "title": "家乡美食大赛",
-      "sort": 39
+      "sort": 38
     },
     {
       "tmdb_id": 328798,
       "tmdb_type": "tv",
       "title": "互相关注",
-      "sort": 40
+      "sort": 39
     },
     {
       "tmdb_id": 119171,
       "tmdb_type": "tv",
       "title": "爱情保卫战",
-      "sort": 41
+      "sort": 40
     },
     {
       "tmdb_id": 249356,
       "tmdb_type": "tv",
       "title": "开门大吉",
-      "sort": 42
+      "sort": 41
     },
     {
       "tmdb_id": 199332,
       "tmdb_type": "tv",
       "title": "非你莫属",
-      "sort": 43
+      "sort": 42
     },
     {
       "tmdb_id": 154770,
       "tmdb_type": "tv",
       "title": "你好，星期六",
-      "sort": 44
-    },
-    {
-      "tmdb_id": 201453,
-      "tmdb_type": "tv",
-      "title": "甜蜜的任务",
-      "sort": 45
+      "sort": 43
     }
   ]
 }
