@@ -1,7 +1,7 @@
 {
   "name": "假面骑士",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-kamen-rider.gif",
-  "updated_at": "2026-12-01 05:40:39",
+  "updated_at": "2026-12-01 20:19:18",
   "videos": [
     {
       "tmdb_id": 318445,
@@ -60,7 +60,7 @@
     {
       "tmdb_id": 139653,
       "tmdb_type": "tv",
-      "title": "假面骑士Build",
+      "title": "假面骑士创骑",
       "sort": 10
     },
     {
