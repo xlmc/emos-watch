@@ -1,7 +1,7 @@
 {
   "name": "假面骑士",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-kamen-rider.gif",
-  "updated_at": "2026-12-03 18:41:16",
+  "updated_at": "2026-12-04 06:20:27",
   "videos": [
     {
       "tmdb_id": 318445,
@@ -132,7 +132,7 @@
     {
       "tmdb_id": 255404,
       "tmdb_type": "tv",
-      "title": "假面骑士Kabuto",
+      "title": "假面骑士甲斗王",
       "sort": 22
     },
     {
