@@ -1,7 +1,7 @@
 {
   "name": "今日更新综艺",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-variety.gif",
-  "updated_at": "2026-12-04 06:20:27",
+  "updated_at": "2026-12-04 19:41:20",
   "videos": [
     {
       "tmdb_id": 344323,
@@ -10,39 +10,39 @@
       "sort": 1
     },
     {
-      "tmdb_id": 342259,
-      "tmdb_type": "tv",
-      "title": "旷野自驾加载中",
-      "sort": 2
-    },
-    {
-      "tmdb_id": 343957,
-      "tmdb_type": "tv",
-      "title": "好好生活",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 326406,
-      "tmdb_type": "tv",
-      "title": "快乐老家",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 322674,
-      "tmdb_type": "tv",
-      "title": "OK了老铁们",
-      "sort": 5
-    },
-    {
       "tmdb_id": 197906,
       "tmdb_type": "tv",
       "title": "声生不息",
-      "sort": 6
+      "sort": 2
     },
     {
       "tmdb_id": 342697,
       "tmdb_type": "tv",
       "title": "继续营业中",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 342259,
+      "tmdb_type": "tv",
+      "title": "旷野自驾加载中",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 343957,
+      "tmdb_type": "tv",
+      "title": "好好生活",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 326406,
+      "tmdb_type": "tv",
+      "title": "快乐老家",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 322674,
+      "tmdb_type": "tv",
+      "title": "OK了老铁们",
       "sort": 7
     },
     {

@@ -1,7 +1,7 @@
 {
   "name": "假面骑士",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-kamen-rider.gif",
-  "updated_at": "2026-12-04 06:20:27",
+  "updated_at": "2026-12-04 19:41:20",
   "videos": [
     {
       "tmdb_id": 318445,
@@ -114,13 +114,13 @@
     {
       "tmdb_id": 261692,
       "tmdb_type": "tv",
-      "title": "假面骑士Decade",
+      "title": "假面骑士帝骑",
       "sort": 19
     },
     {
       "tmdb_id": 261680,
       "tmdb_type": "tv",
-      "title": "假面骑士Kiva",
+      "title": "假面骑士月骑",
       "sort": 20
     },
     {
