@@ -1,7 +1,7 @@
 {
   "name": "今日更新综艺",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-variety.gif",
-  "updated_at": "2026-12-08 16:38:42",
+  "updated_at": "2026-12-09 04:53:20",
   "videos": [
     {
       "tmdb_id": 344768,
@@ -196,64 +196,70 @@
       "sort": 32
     },
     {
+      "tmdb_id": 291862,
+      "tmdb_type": "tv",
+      "title": "背后",
+      "sort": 33
+    },
+    {
       "tmdb_id": 333124,
       "tmdb_type": "tv",
       "title": "娜就聊姐姐",
-      "sort": 33
+      "sort": 34
     },
     {
       "tmdb_id": 126490,
       "tmdb_type": "tv",
       "title": "我家那闺女",
-      "sort": 34
+      "sort": 35
     },
     {
       "tmdb_id": 339445,
       "tmdb_type": "tv",
       "title": "飞行嘉宾",
-      "sort": 35
+      "sort": 36
     },
     {
       "tmdb_id": 131040,
       "tmdb_type": "tv",
       "title": "披荆斩棘",
-      "sort": 36
+      "sort": 37
     },
     {
       "tmdb_id": 331569,
       "tmdb_type": "tv",
       "title": "不想睡的星期五",
-      "sort": 37
+      "sort": 38
     },
     {
       "tmdb_id": 330052,
       "tmdb_type": "tv",
       "title": "家乡美食大赛",
-      "sort": 38
+      "sort": 39
     },
     {
       "tmdb_id": 328798,
       "tmdb_type": "tv",
       "title": "互相关注",
-      "sort": 39
+      "sort": 40
     },
     {
       "tmdb_id": 119171,
       "tmdb_type": "tv",
       "title": "爱情保卫战",
-      "sort": 40
+      "sort": 41
     },
     {
       "tmdb_id": 199332,
       "tmdb_type": "tv",
       "title": "非你莫属",
-      "sort": 41
+      "sort": 42
     },
     {
       "tmdb_id": 154770,
       "tmdb_type": "tv",
       "title": "你好，星期六",
-      "sort": 42
+      "sort": 43
     }
   ]
 }
