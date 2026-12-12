@@ -1,7 +1,7 @@
 {
   "name": "今日更新综艺",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-variety.gif",
-  "updated_at": "2026-12-12 09:55:09",
+  "updated_at": "2026-12-12 20:29:43",
   "videos": [
     {
       "tmdb_id": 309100,
@@ -16,81 +16,81 @@
       "sort": 2
     },
     {
-      "tmdb_id": 114473,
-      "tmdb_type": "tv",
-      "title": "名侦探学院",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 231620,
-      "tmdb_type": "tv",
-      "title": "现在就出发",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 154770,
-      "tmdb_type": "tv",
-      "title": "你好，星期六",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 345379,
-      "tmdb_type": "tv",
-      "title": "单程博弈法",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 324569,
-      "tmdb_type": "tv",
-      "title": "夫妻肺片",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 344768,
-      "tmdb_type": "tv",
-      "title": "2026爱奇艺尖叫之夜",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 344323,
-      "tmdb_type": "tv",
-      "title": "先出发再说",
-      "sort": 9
-    },
-    {
       "tmdb_id": 343957,
       "tmdb_type": "tv",
       "title": "好好生活",
-      "sort": 10
+      "sort": 3
     },
     {
-      "tmdb_id": 326406,
+      "tmdb_id": 114473,
       "tmdb_type": "tv",
-      "title": "快乐老家",
-      "sort": 11
-    },
-    {
-      "tmdb_id": 322674,
-      "tmdb_type": "tv",
-      "title": "OK了老铁们",
-      "sort": 12
-    },
-    {
-      "tmdb_id": 197906,
-      "tmdb_type": "tv",
-      "title": "声生不息",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 342697,
-      "tmdb_type": "tv",
-      "title": "继续营业中",
-      "sort": 14
+      "title": "名侦探学院",
+      "sort": 4
     },
     {
       "tmdb_id": 341991,
       "tmdb_type": "tv",
       "title": "我推的歌",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 231620,
+      "tmdb_type": "tv",
+      "title": "现在就出发",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 154770,
+      "tmdb_type": "tv",
+      "title": "你好，星期六",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 345379,
+      "tmdb_type": "tv",
+      "title": "单程博弈法",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 324569,
+      "tmdb_type": "tv",
+      "title": "夫妻肺片",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 344768,
+      "tmdb_type": "tv",
+      "title": "2026爱奇艺尖叫之夜",
+      "sort": 10
+    },
+    {
+      "tmdb_id": 344323,
+      "tmdb_type": "tv",
+      "title": "先出发再说",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 326406,
+      "tmdb_type": "tv",
+      "title": "快乐老家",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 322674,
+      "tmdb_type": "tv",
+      "title": "OK了老铁们",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 197906,
+      "tmdb_type": "tv",
+      "title": "声生不息",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 342697,
+      "tmdb_type": "tv",
+      "title": "继续营业中",
       "sort": 15
     },
     {
