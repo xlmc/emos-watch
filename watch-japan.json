@@ -1,7 +1,7 @@
 {
   "name": "厕纸",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-japan.gif",
-  "updated_at": "2026-12-12 20:29:43",
+  "updated_at": "2026-12-13 08:34:16",
   "videos": [
     {
       "tmdb_id": 326247,
@@ -292,33 +292,33 @@
       "sort": 48
     },
     {
+      "tmdb_id": 105009,
+      "tmdb_type": "tv",
+      "title": "东京复仇者",
+      "sort": 49
+    },
+    {
       "tmdb_id": 73223,
       "tmdb_type": "tv",
       "title": "黑色五叶草",
-      "sort": 49
+      "sort": 50
     },
     {
       "tmdb_id": 335788,
       "tmdb_type": "tv",
       "title": "苍蓝传承  威尔什与榭达",
-      "sort": 50
+      "sort": 51
     },
     {
       "tmdb_id": 324502,
       "tmdb_type": "tv",
       "title": "装备我最强",
-      "sort": 51
+      "sort": 52
     },
     {
       "tmdb_id": 220542,
       "tmdb_type": "tv",
       "title": "药屋少女的呢喃",
-      "sort": 52
-    },
-    {
-      "tmdb_id": 105009,
-      "tmdb_type": "tv",
-      "title": "东京复仇者",
       "sort": 53
     },
     {
