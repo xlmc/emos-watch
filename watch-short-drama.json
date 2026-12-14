@@ -1,7 +1,7 @@
 {
   "name": "横屏精品短剧",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-short-drama.gif",
-  "updated_at": "2026-12-14 08:09:17",
+  "updated_at": "2026-12-14 19:01:44",
   "videos": [
     {
       "tmdb_id": 210851,
@@ -10,15 +10,15 @@
       "sort": 1
     },
     {
-      "tmdb_id": 229229,
-      "tmdb_type": "tv",
-      "title": "古相思曲",
-      "sort": 2
-    },
-    {
       "tmdb_id": 247408,
       "tmdb_type": "tv",
       "title": "执笔",
+      "sort": 2
+    },
+    {
+      "tmdb_id": 229229,
+      "tmdb_type": "tv",
+      "title": "古相思曲",
       "sort": 3
     },
     {
