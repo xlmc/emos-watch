@@ -1,7 +1,7 @@
 {
   "name": "今日更新综艺",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-variety.gif",
-  "updated_at": "2026-12-16 18:19:39",
+  "updated_at": "2026-12-17 03:08:49",
   "videos": [
     {
       "tmdb_id": 324569,
@@ -16,123 +16,123 @@
       "sort": 2
     },
     {
+      "tmdb_id": 338938,
+      "tmdb_type": "tv",
+      "title": "后会友期",
+      "sort": 3
+    },
+    {
       "tmdb_id": 309100,
       "tmdb_type": "tv",
       "title": "宇宙闪烁请注意",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 345554,
       "tmdb_type": "tv",
       "title": "单挑荒野：火之章",
-      "sort": 4
+      "sort": 5
     },
     {
       "tmdb_id": 257161,
       "tmdb_type": "tv",
       "title": "喜人奇妙夜",
-      "sort": 5
+      "sort": 6
     },
     {
       "tmdb_id": 345379,
       "tmdb_type": "tv",
       "title": "单程博弈法",
-      "sort": 6
+      "sort": 7
     },
     {
       "tmdb_id": 344768,
       "tmdb_type": "tv",
       "title": "2026爱奇艺尖叫之夜",
-      "sort": 7
+      "sort": 8
     },
     {
       "tmdb_id": 344323,
       "tmdb_type": "tv",
       "title": "先出发再说",
-      "sort": 8
+      "sort": 9
     },
     {
       "tmdb_id": 343957,
       "tmdb_type": "tv",
       "title": "好好生活",
-      "sort": 9
+      "sort": 10
     },
     {
       "tmdb_id": 326406,
       "tmdb_type": "tv",
       "title": "快乐老家",
-      "sort": 10
+      "sort": 11
     },
     {
       "tmdb_id": 322674,
       "tmdb_type": "tv",
       "title": "OK了老铁们",
-      "sort": 11
+      "sort": 12
     },
     {
       "tmdb_id": 197906,
       "tmdb_type": "tv",
       "title": "声生不息",
-      "sort": 12
+      "sort": 13
     },
     {
       "tmdb_id": 342697,
       "tmdb_type": "tv",
       "title": "继续营业中",
-      "sort": 13
+      "sort": 14
     },
     {
       "tmdb_id": 114473,
       "tmdb_type": "tv",
       "title": "名侦探学院",
-      "sort": 14
+      "sort": 15
     },
     {
       "tmdb_id": 341991,
       "tmdb_type": "tv",
       "title": "我推的歌",
-      "sort": 15
+      "sort": 16
     },
     {
       "tmdb_id": 345528,
       "tmdb_type": "tv",
       "title": "Nayi Manzil",
-      "sort": 16
+      "sort": 17
     },
     {
       "tmdb_id": 341771,
       "tmdb_type": "tv",
       "title": "夏日的星星",
-      "sort": 17
+      "sort": 18
     },
     {
       "tmdb_id": 342265,
       "tmdb_type": "tv",
       "title": "一起淋场太阳雨",
-      "sort": 18
+      "sort": 19
     },
     {
       "tmdb_id": 261394,
       "tmdb_type": "tv",
       "title": "音乐缘计划",
-      "sort": 19
+      "sort": 20
     },
     {
       "tmdb_id": 341242,
       "tmdb_type": "tv",
       "title": "瞬间喜剧挑战赛",
-      "sort": 20
+      "sort": 21
     },
     {
       "tmdb_id": 341851,
       "tmdb_type": "tv",
       "title": "兰香如故·花胜秋宴",
-      "sort": 21
-    },
-    {
-      "tmdb_id": 338938,
-      "tmdb_type": "tv",
-      "title": "后会友期",
       "sort": 22
     },
     {
@@ -232,40 +232,34 @@
       "sort": 38
     },
     {
-      "tmdb_id": 298320,
-      "tmdb_type": "tv",
-      "title": "合伙人",
-      "sort": 39
-    },
-    {
       "tmdb_id": 330052,
       "tmdb_type": "tv",
       "title": "家乡美食大赛",
-      "sort": 40
+      "sort": 39
     },
     {
       "tmdb_id": 328798,
       "tmdb_type": "tv",
       "title": "互相关注",
-      "sort": 41
+      "sort": 40
     },
     {
       "tmdb_id": 119171,
       "tmdb_type": "tv",
       "title": "爱情保卫战",
-      "sort": 42
+      "sort": 41
     },
     {
       "tmdb_id": 199332,
       "tmdb_type": "tv",
       "title": "非你莫属",
-      "sort": 43
+      "sort": 42
     },
     {
       "tmdb_id": 154770,
       "tmdb_type": "tv",
       "title": "你好，星期六",
-      "sort": 44
+      "sort": 43
     }
   ]
 }
