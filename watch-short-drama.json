@@ -1,7 +1,7 @@
 {
   "name": "横屏精品短剧",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-short-drama.gif",
-  "updated_at": "2026-12-22 12:21:34",
+  "updated_at": "2026-12-23 00:11:19",
   "videos": [
     {
       "tmdb_id": 210851,
@@ -22,15 +22,15 @@
       "sort": 3
     },
     {
-      "tmdb_id": 230468,
-      "tmdb_type": "tv",
-      "title": "风月变",
-      "sort": 4
-    },
-    {
       "tmdb_id": 229229,
       "tmdb_type": "tv",
       "title": "古相思曲",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 230468,
+      "tmdb_type": "tv",
+      "title": "风月变",
       "sort": 5
     },
     {
