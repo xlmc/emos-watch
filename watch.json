@@ -1,54 +1,54 @@
 {
   "name": "今日更新综艺",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-variety.gif",
-  "updated_at": "2026-12-23 00:11:19",
+  "updated_at": "2026-12-23 11:40:55",
   "videos": [
+    {
+      "tmdb_id": 324569,
+      "tmdb_type": "tv",
+      "title": "夫妻肺片",
+      "sort": 1
+    },
     {
       "tmdb_id": 346422,
       "tmdb_type": "tv",
       "title": "2026腾讯视频星光大赏",
-      "sort": 1
+      "sort": 2
     },
     {
       "tmdb_id": 342259,
       "tmdb_type": "tv",
       "title": "旷野地图加载中",
-      "sort": 2
+      "sort": 3
     },
     {
       "tmdb_id": 346346,
       "tmdb_type": "tv",
       "title": "老有意思群友会",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 309100,
       "tmdb_type": "tv",
       "title": "宇宙闪烁请注意",
-      "sort": 4
+      "sort": 5
     },
     {
       "tmdb_id": 345554,
       "tmdb_type": "tv",
       "title": "单挑荒野：火之章",
-      "sort": 5
+      "sort": 6
     },
     {
       "tmdb_id": 257161,
       "tmdb_type": "tv",
       "title": "喜人奇妙夜",
-      "sort": 6
+      "sort": 7
     },
     {
       "tmdb_id": 345379,
       "tmdb_type": "tv",
       "title": "单程博弈法",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 324569,
-      "tmdb_type": "tv",
-      "title": "夫妻肺片",
       "sort": 8
     },
     {
