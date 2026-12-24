@@ -1,7 +1,7 @@
 {
   "name": "厕纸",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-japan.gif",
-  "updated_at": "2026-12-23 23:59:51",
+  "updated_at": "2026-12-24 11:43:57",
   "videos": [
     {
       "tmdb_id": 326247,
@@ -454,57 +454,57 @@
       "sort": 75
     },
     {
+      "tmdb_id": 79166,
+      "tmdb_type": "tv",
+      "title": "碧蓝之海",
+      "sort": 76
+    },
+    {
       "tmdb_id": 325158,
       "tmdb_type": "tv",
       "title": "无用圣女的异世界美食之旅 凭借隐藏技能召唤露营车",
-      "sort": 76
+      "sort": 77
     },
     {
       "tmdb_id": 309974,
       "tmdb_type": "tv",
       "title": "与奔跑在透明之夜的你，谈一场看不见的恋爱。",
-      "sort": 77
+      "sort": 78
     },
     {
       "tmdb_id": 302051,
       "tmdb_type": "tv",
       "title": "『你们先走我断后』，于是10年后我成为了传说",
-      "sort": 78
+      "sort": 79
     },
     {
       "tmdb_id": 298831,
       "tmdb_type": "tv",
       "title": "暴怒千金发誓复仇。～凭借魔导书之力碾碎祖国～",
-      "sort": 79
+      "sort": 80
     },
     {
       "tmdb_id": 295840,
       "tmdb_type": "tv",
       "title": "炎之斗球女 弹子",
-      "sort": 80
+      "sort": 81
     },
     {
       "tmdb_id": 295071,
       "tmdb_type": "tv",
       "title": "再见菈菈",
-      "sort": 81
+      "sort": 82
     },
     {
       "tmdb_id": 284581,
       "tmdb_type": "tv",
       "title": "最强废渣皇子暗中活跃于帝位之争",
-      "sort": 82
+      "sort": 83
     },
     {
       "tmdb_id": 250008,
       "tmdb_type": "tv",
       "title": "转学后班上的清纯可爱美少女，竟是小时候玩在一起的哥们儿",
-      "sort": 83
-    },
-    {
-      "tmdb_id": 79166,
-      "tmdb_type": "tv",
-      "title": "碧蓝之海",
       "sort": 84
     },
     {
@@ -1042,21 +1042,21 @@
       "sort": 173
     },
     {
+      "tmdb_id": 207564,
+      "tmdb_type": "tv",
+      "title": "转生成自动贩卖机的我今天也在迷宫徘徊",
+      "sort": 174
+    },
+    {
       "tmdb_id": 94404,
       "tmdb_type": "tv",
       "title": "异兽魔都",
-      "sort": 174
+      "sort": 175
     },
     {
       "tmdb_id": 72517,
       "tmdb_type": "tv",
       "title": "欢迎来到实力至上主义的教室",
-      "sort": 175
-    },
-    {
-      "tmdb_id": 207564,
-      "tmdb_type": "tv",
-      "title": "转生成自动贩卖机的我今天也在迷宫徘徊",
       "sort": 176
     },
     {
