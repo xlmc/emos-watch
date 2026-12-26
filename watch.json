@@ -1,132 +1,132 @@
 {
   "name": "今日更新综艺",
   "cover": "https://cdn.jsdelivr.net/gh/xlmc/emos-watch@main/cover-variety.gif",
-  "updated_at": "2026-12-25 23:59:29",
+  "updated_at": "2026-12-26 11:25:38",
   "videos": [
     {
-      "tmdb_id": 346330,
+      "tmdb_id": 346623,
       "tmdb_type": "tv",
-      "title": "一年一度笑声大会",
+      "title": "向野的我们",
       "sort": 1
-    },
-    {
-      "tmdb_id": 257161,
-      "tmdb_type": "tv",
-      "title": "喜人奇妙夜",
-      "sort": 2
-    },
-    {
-      "tmdb_id": 324569,
-      "tmdb_type": "tv",
-      "title": "夫妻肺片",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 197906,
-      "tmdb_type": "tv",
-      "title": "声生不息",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 342697,
-      "tmdb_type": "tv",
-      "title": "继续营业中",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 341991,
-      "tmdb_type": "tv",
-      "title": "我推的歌",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 261394,
-      "tmdb_type": "tv",
-      "title": "音乐缘计划",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 341242,
-      "tmdb_type": "tv",
-      "title": "瞬间喜剧挑战赛",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 346422,
-      "tmdb_type": "tv",
-      "title": "2026腾讯视频星光大赏",
-      "sort": 9
-    },
-    {
-      "tmdb_id": 342259,
-      "tmdb_type": "tv",
-      "title": "旷野地图加载中",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 346346,
-      "tmdb_type": "tv",
-      "title": "老有意思群友会",
-      "sort": 11
     },
     {
       "tmdb_id": 309100,
       "tmdb_type": "tv",
       "title": "宇宙闪烁请注意",
-      "sort": 12
+      "sort": 2
     },
     {
       "tmdb_id": 345554,
       "tmdb_type": "tv",
       "title": "单挑荒野：火之章",
-      "sort": 13
+      "sort": 3
     },
     {
-      "tmdb_id": 345379,
+      "tmdb_id": 257161,
       "tmdb_type": "tv",
-      "title": "单程博弈法",
-      "sort": 14
-    },
-    {
-      "tmdb_id": 344768,
-      "tmdb_type": "tv",
-      "title": "2026爱奇艺尖叫之夜",
-      "sort": 15
-    },
-    {
-      "tmdb_id": 344323,
-      "tmdb_type": "tv",
-      "title": "先出发再说",
-      "sort": 16
-    },
-    {
-      "tmdb_id": 343957,
-      "tmdb_type": "tv",
-      "title": "好好生活",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 346272,
-      "tmdb_type": "tv",
-      "title": "水果大富翁",
-      "sort": 18
-    },
-    {
-      "tmdb_id": 326406,
-      "tmdb_type": "tv",
-      "title": "快乐老家",
-      "sort": 19
-    },
-    {
-      "tmdb_id": 322674,
-      "tmdb_type": "tv",
-      "title": "OK了老铁们",
-      "sort": 20
+      "title": "喜人奇妙夜",
+      "sort": 4
     },
     {
       "tmdb_id": 114473,
       "tmdb_type": "tv",
       "title": "名侦探学院",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 154770,
+      "tmdb_type": "tv",
+      "title": "你好，星期六",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 346330,
+      "tmdb_type": "tv",
+      "title": "一年一度笑声大会",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 346422,
+      "tmdb_type": "tv",
+      "title": "2026腾讯视频星光大赏",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 342259,
+      "tmdb_type": "tv",
+      "title": "旷野地图加载中",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 346346,
+      "tmdb_type": "tv",
+      "title": "老有意思群友会",
+      "sort": 10
+    },
+    {
+      "tmdb_id": 345379,
+      "tmdb_type": "tv",
+      "title": "单程博弈法",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 324569,
+      "tmdb_type": "tv",
+      "title": "夫妻肺片",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 344768,
+      "tmdb_type": "tv",
+      "title": "2026爱奇艺尖叫之夜",
+      "sort": 13
+    },
+    {
+      "tmdb_id": 344323,
+      "tmdb_type": "tv",
+      "title": "先出发再说",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 343957,
+      "tmdb_type": "tv",
+      "title": "好好生活",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 346272,
+      "tmdb_type": "tv",
+      "title": "水果大富翁",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 326406,
+      "tmdb_type": "tv",
+      "title": "快乐老家",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 322674,
+      "tmdb_type": "tv",
+      "title": "OK了老铁们",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 197906,
+      "tmdb_type": "tv",
+      "title": "声生不息",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 342697,
+      "tmdb_type": "tv",
+      "title": "继续营业中",
+      "sort": 20
+    },
+    {
+      "tmdb_id": 341991,
+      "tmdb_type": "tv",
+      "title": "我推的歌",
       "sort": 21
     },
     {
@@ -154,15 +154,15 @@
       "sort": 25
     },
     {
-      "tmdb_id": 338938,
+      "tmdb_id": 261394,
       "tmdb_type": "tv",
-      "title": "后会友期",
+      "title": "音乐缘计划",
       "sort": 26
     },
     {
-      "tmdb_id": 339557,
+      "tmdb_id": 341242,
       "tmdb_type": "tv",
-      "title": "超正的我们",
+      "title": "瞬间喜剧挑战赛",
       "sort": 27
     },
     {
@@ -172,111 +172,111 @@
       "sort": 28
     },
     {
+      "tmdb_id": 338938,
+      "tmdb_type": "tv",
+      "title": "后会友期",
+      "sort": 29
+    },
+    {
+      "tmdb_id": 339557,
+      "tmdb_type": "tv",
+      "title": "超正的我们",
+      "sort": 30
+    },
+    {
       "tmdb_id": 239038,
       "tmdb_type": "tv",
       "title": "爱的修学旅行",
-      "sort": 29
+      "sort": 31
     },
     {
       "tmdb_id": 338936,
       "tmdb_type": "tv",
       "title": "好好好你这么整是吧",
-      "sort": 30
+      "sort": 32
     },
     {
       "tmdb_id": 231620,
       "tmdb_type": "tv",
       "title": "现在就出发",
-      "sort": 31
+      "sort": 33
     },
     {
       "tmdb_id": 118977,
       "tmdb_type": "tv",
       "title": "典籍里的中国",
-      "sort": 32
+      "sort": 34
     },
     {
       "tmdb_id": 339002,
       "tmdb_type": "tv",
       "title": "朋友别见外",
-      "sort": 33
+      "sort": 35
     },
     {
       "tmdb_id": 342699,
       "tmdb_type": "tv",
       "title": "国宝寻音",
-      "sort": 34
+      "sort": 36
     },
     {
       "tmdb_id": 337555,
       "tmdb_type": "tv",
       "title": "对味",
-      "sort": 35
-    },
-    {
-      "tmdb_id": 336051,
-      "tmdb_type": "tv",
-      "title": "东方纹样·有点东西",
-      "sort": 36
+      "sort": 37
     },
     {
       "tmdb_id": 87150,
       "tmdb_type": "tv",
       "title": "梦想改造家",
-      "sort": 37
+      "sort": 38
     },
     {
       "tmdb_id": 121876,
       "tmdb_type": "tv",
       "title": "花儿与少年",
-      "sort": 38
+      "sort": 39
     },
     {
       "tmdb_id": 333124,
       "tmdb_type": "tv",
       "title": "娜就聊姐姐",
-      "sort": 39
+      "sort": 40
     },
     {
       "tmdb_id": 126490,
       "tmdb_type": "tv",
       "title": "我家那闺女",
-      "sort": 40
+      "sort": 41
     },
     {
       "tmdb_id": 331569,
       "tmdb_type": "tv",
       "title": "不想睡的星期五",
-      "sort": 41
+      "sort": 42
     },
     {
       "tmdb_id": 330052,
       "tmdb_type": "tv",
       "title": "家乡美食大赛",
-      "sort": 42
+      "sort": 43
     },
     {
       "tmdb_id": 328798,
       "tmdb_type": "tv",
       "title": "互相关注",
-      "sort": 43
+      "sort": 44
     },
     {
       "tmdb_id": 119171,
       "tmdb_type": "tv",
       "title": "爱情保卫战",
-      "sort": 44
+      "sort": 45
     },
     {
       "tmdb_id": 199332,
       "tmdb_type": "tv",
       "title": "非你莫属",
-      "sort": 45
-    },
-    {
-      "tmdb_id": 154770,
-      "tmdb_type": "tv",
-      "title": "你好，星期六",
       "sort": 46
     }
   ]
